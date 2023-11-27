@@ -1,4 +1,4 @@
-## Appearance
+# Appearance
 
 The `Appearance` component is a part of a larger React application. It's responsible for handling the appearance settings of a character in a 3D modeling or animation application. This component provides a user interface for loading and manipulating 3D models, animations, and textures.
 
