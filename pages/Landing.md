@@ -1,10 +1,8 @@
-## Landing
-
 The `Landing` component is a part of a React application that serves as the landing page. It provides the user with options to create, optimize, or load a character. Each option is represented by a button, and clicking on these buttons triggers different actions. The component also interacts with various contexts to manage the application's state and play sounds based on user interactions.
 
 Think of this code as the main menu of a video game. When you start the game, you see options to create a new character, optimize an existing one, or load a previously saved character. Each option is a button you can click. When you click a button, the game changes to the appropriate mode (create, optimize, or load), and a sound plays if the game's sound is turned on.
 
-**Import Statements**
+## Import Statements
 
 ```jsx!
 import React from "react"
@@ -16,7 +14,7 @@ import { AudioContext } from "../context/AudioContext"
 
 `React` is the base library. `styles` is a CSS module for styling the component. `ViewContext`, `SoundContext`, and `AudioContext` are React contexts used for managing the application's state.
 
-**Function Definitions**
+## Function Definitions
 
 ```jsx!
 function Landing() {
@@ -45,7 +43,7 @@ function Landing() {
 The `Landing` function is the main component function. It uses the `useContext` hook to access the methods and values from the imported contexts. Three helper functions (`createCharacter`, `optimizeCharacter`, `loadCharacter`) are defined to handle button clicks. Each function sets a different view mode and plays a sound if the application is not muted.
 
 
-**Render Method**
+## Render Method
 
 ```jsx!
   return (

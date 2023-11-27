@@ -1,13 +1,9 @@
-# Bio
-
-**Summary**
-
 The `BioPage` component is a part of a character creation process in a game or application. It allows users to customize their character's biography, including their name, voice, favorite color, greeting, and a description. It also includes three questions about the character's personality, relationships, and hobbies. The user's selections are stored in a local state and can be updated dynamically.
 
 Think of this code as a form for creating a character in a video game. You can fill in details like the character's name, voice, favorite color, and a short biography. You can also answer some questions about the character's personality, hobbies, and relationships. As you fill in the form, your answers are saved so you can come back and change them later. There are also buttons to go back to the previous step or move on to the next step in the character creation process.
 
 
-**Import Statements**
+## Import Statements
 
 ```jsx
 import React, { useContext, useEffect } from "react"
@@ -23,7 +19,7 @@ import { AudioContext } from "../context/AudioContext"
 import { SceneContext } from "../context/SceneContext"
 ```
 
-**Helper Functions**
+## Helper Functions
 
 There are several helper functions defined in the file:
 
@@ -37,7 +33,7 @@ export const getHobbyQuestionsAndAnswers = (personality) => { ... }
 export const getRelationshipQuestionsAndAnswers = (personality) => { ... }
 ```
 
-**BioPage Component**
+## BioPage Component
 
 The `BioPage` component is a functional component that uses several hooks to manage its state and side effects. It uses the useContext hook to access the necessary contexts, the `useState` hook to manage the character's full biography, and the useEffect hook to update the local storage whenever the biography changes.
 

@@ -1,7 +1,3 @@
-# Create
-
-
-
 In layman's terms, this code defines a component in a React application that allows users to select a character class for a game. The component fetches a list of available classes from a context, displays them in a scrollable container, and allows the user to select a class. If the class is disabled, the user cannot select it. When a class is selected, the component fetches additional information about the class and transitions to a different view. The component also plays different sounds based on user interactions, if the sound is not muted.
 
 
@@ -21,7 +17,7 @@ import { SoundContext } from "../context/SoundContext"
 import { AudioContext } from "../context/AudioContext"
 ```
 
-**Create Function Component**
+## Create Function Component
 
 The `Create` function component takes a `fetchCharacterManifest` function as a prop. This function is used to fetch additional information about a class when it is selected.
 
@@ -31,7 +27,7 @@ function Create({fetchCharacterManifest}) {
 }
 ```
 
-**State and Contexts**
+## State and Contexts
 
 The component uses several pieces of state and context. The `useState` hook is used to manage the `classes` state, which is an array of available classes. The `useContext` hook is used to access shared state from the `ViewContext`, `SoundContext`, `AudioContext`, and `SceneContext`.
 
@@ -44,7 +40,7 @@ const { manifest } = React.useContext(SceneContext)
 const [ classes, setClasses ] = useState([]) 
 ```
 
-**useEffect Hook**
+## useEffect Hook
 
 The `useEffect` hook is used to update the `classes` state whenever the `manifest` context changes. The `manifest` context contains information about the available classes.
 
@@ -68,7 +64,7 @@ useEffect(() => {
 }, [manifest])
 ```
 
-**Event Handlers**
+## Event Handlers
 
 The component defines several event handlers for user interactions. The `back` function is called when the user wants to go back to the previous view. The `selectClass` function is called when the user selects a class. The `hoverClass` function is called when the user hovers over a class.
 
@@ -90,7 +86,7 @@ const hoverClass = () => {
 }
 ```
 
-**Render Method**
+## Render Method
 
 The render method returns the JSX that defines the component's UI. It maps over the `classes` state to create a list of class options. Each class option is a `div` that displays the class's image, icon, name, and description. If the class is disabled, it cannot be clicked or hovered over.
 
