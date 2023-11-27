@@ -1,5 +1,3 @@
-## Save
-
 The `Save` component is a part of a React application that provides a user interface for saving a character. It includes buttons for going back, merging options, exporting, and minting. The component also interacts with several contexts to manage view modes, language, sound, and audio settings.
 
 In layman's terms, this component is like a control panel for a character in a game or app. It allows the user to save their character, go back to previous steps, export their character's image, and perform a process called "minting". It also adjusts its behavior based on the user's language and sound settings. Here's a breakdown of what it doesn:

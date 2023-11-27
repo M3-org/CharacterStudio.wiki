@@ -1,8 +1,6 @@
-## View
-
 The `View` component is a part of a React application that handles the user interface for a chat feature. It uses various contexts to manage state and behavior, such as view mode, sound, audio, and language settings. The component also controls a microphone feature and speech recognition. In layman's terms, this component is like the control center for a chat room where users can interact with each other, and it manages how the chat room looks, sounds, and behaves.
 
-**Imports**
+## Imports
 
 ```jsx!
 import React, { useContext } from "react"
@@ -17,7 +15,7 @@ import { AudioContext } from "../context/AudioContext"
 
 The component imports necessary modules, styles, and contexts. `useContext` is a React hook that allows the component to access the state and functions provided by the imported contexts.
 
-**Component Function**
+## Component Function
 
 ```jsx!
 function View({templateInfo}) {
@@ -28,7 +26,7 @@ function View({templateInfo}) {
 The `View` component receives `templateInfo` as a prop.
 
 
-**State and Context**
+## State and Context
 
 
 ```jsx!
@@ -49,7 +47,7 @@ The component uses several pieces of state and context:
 - `isMute`: A state variable from `AudioContext` to check if the audio is muted.
 - `t`: A function from `LanguageContext` to translate text.
 
-**Back Function**
+## Back Function
 
 ```jsx!
 const back = () => {
@@ -64,7 +62,7 @@ const back = () => {
 
 The `back` function changes the view mode to `SAVE`, plays a sound if audio is not muted, stops speech recognition if it's active, and disables the microphone.
 
-**Render**
+## Render
 
 ```jsx
 return (
@@ -74,7 +72,7 @@ return (
 
 The component renders a chat interface with a title, a `Chat` component, and a `CustomButton` component. The `Chat` component receives several props related to the microphone and speech recognition. The `CustomButton` component is configured to act as a back button.
 
-**Export**
+## Export
 
 ```jsx
 export default View

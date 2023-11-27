@@ -1,8 +1,6 @@
-## Mint
-
 The `MintComponent` is a React component that provides the functionality for minting a digital asset. In layman's terms, it's like a factory machine interface where you can create your own unique digital item (like a character in a game). This component handles the process of creating the item, showing the status of the creation process, and providing buttons to navigate to other parts of the application.
 
-**Imports**
+## Imports
 
 The component imports several dependencies, including styles, contexts, a custom button component, and a utility function for minting assets.
 
@@ -17,7 +15,7 @@ import { AudioContext } from "../context/AudioContext"
 import { mintAsset } from "../library/mint-utils"
 ```
 
-**Component Definition**
+## Component Definition
 
 The `MintComponent` is a functional component that takes a `getFaceScreenshot` prop. It uses several contexts to get and set various application states.
 
@@ -33,7 +31,7 @@ function MintComponent({getFaceScreenshot}) {
 ```
 
 
-**State Variables**
+## State Variables
 
 The component uses two state variables: `status` to store the current status of the minting process, and `minting` to store whether the minting process is currently ongoing.
 
@@ -42,7 +40,7 @@ const [status, setStatus] = React.useState("")
 const [minting, setMinting]= React.useState(false)
 ```
 
-**Functions**
+## Functions
 
 The component defines several functions:
 
@@ -57,7 +55,7 @@ function MenuTitle() {...}
 async function Mint(){...}
 ```
 
-**Render**
+## Render
 
 The component returns a JSX structure that includes:
 
@@ -73,7 +71,7 @@ return (
 )
 ```
 
-**Export**
+## Export
 
 Finally, the `MintComponent` is exported for use in other parts of the application.
 
