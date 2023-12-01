@@ -236,7 +236,7 @@ ___
 *required object array*
 
 Includes trait collection and group specific information such as culling values.
-This is the data were all your model traits will be taken / defined
+This is the data were all your model traits will be taken / defined.
 Every option from below will be enclosed in an array, this is an example of a full trait option:
 ```json
   "traits": [
@@ -274,7 +274,7 @@ Display name for this group trait.
 Example:
 
 ```json
-"trait":"Skin"
+"name":"Skin"
 ```
 
 ### iconSvg
