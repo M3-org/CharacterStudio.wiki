@@ -130,35 +130,6 @@ Example:
 "lipSyncTraits":["BODY"]
 ```
 
-### blinkerTraits
-*optional string array*
-
-Trait group names that will be considered for preview blinking animation when testing.
-
-Example:
-```json
-"blinkerTraits":["BODY"]
-```
-
-### traitRestrictions
-*optional type object*
-
-Definition for what traits cannot be together with other traits or types
-
-**restrictedTraits *(optional string array)***: What traits cannot go when this trait is selected.
-
-**restrictedTypes *(optional string array)***: What types cannot go when this trait is selected.
-
-
-Example:
-```json
-"traitRestrictions":{
-    "CLOTHING":{
-      "restrictedTraits":[],
-      "restrictedTypes":["hoodie"]
-    }
-}
-```
 
 ### typeRestrictions
 *optional type object*
@@ -326,6 +297,26 @@ Example:
     "distance": 3.0,
     "height": 0.8
 }
+```
+
+### restrictedTraits
+*optional array string*
+
+Definition for what traits cannot go when this trait is selected.
+
+Example:
+```json
+"restrictedTraits":["DRESS"]
+```
+
+### restrictedTraits
+*optional array string*
+
+Definition for what types cannot go when this trait is selected.
+
+Example:
+```json
+"restrictedTypes":["Hoodie"]
 ```
 
 ### collection (traits)
