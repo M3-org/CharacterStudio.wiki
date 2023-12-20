@@ -80,14 +80,15 @@ Character studio will search on root directory + each animation path:
 
 ```./character-assets/animations/idle.fbx```
 
-### exportScale
+
+### displayScale
 *optional number*
 
-Default export scale value for character when downloading and previewing, default is 1
+Default display scale value for character when previewing, default is 1
 
 Example:
 ```json
-"exportScale":0.7
+"displayScale":0.7
 ```
 
 ### requiredTraits
@@ -169,7 +170,15 @@ Example:
 "defaultCullingDistance":[0.1,0.01]
 ```
 
+### canDownload
+*optional boolean (true)*
 
+Can The user download generated model?
+
+Example:
+```json
+"canDownload":true
+```
 
 ### offset
 *optional array[3] number*
@@ -180,6 +189,29 @@ Example:
 ```json
 "offset":[0.0,0.1,0.0]
 ```
+
+___
+## downloadOptions
+*optional object data*
+
+Include options that will be used when downloading the resulting character
+
+Example:
+```json
+"downloadOptions":{
+    "scale":0.7,
+    "screenshotFaceDistance":[0,0,0.3],
+    "screenshotFOV":75,
+    "mToonAtlasSize":2048,
+    "mToonAtlasSizeTransp":2048,
+    "stdAtlasSize":2048,
+    "stdAtlasSizeTransp":2048,
+    "exportStdAtlas":false,
+    "exportMtoonAtlas":true, 
+    "vrmMeta":{...}
+}
+```
+
 ### vrmMeta
 *optional object data*
 
