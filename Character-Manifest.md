@@ -91,6 +91,16 @@ Example:
 "displayScale":0.7
 ```
 
+### initialTraits
+*optional string array*
+
+Trait group names that will be loaded at the begining. Trait group names are defined inside trait collections.
+
+Example:
+```json
+"initialTraits":["BODY", "CLOTHING"]
+```
+
 ### requiredTraits
 *optional string array*
 
