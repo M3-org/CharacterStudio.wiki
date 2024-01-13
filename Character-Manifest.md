@@ -214,6 +214,8 @@ Example:
     "screenshotFaceOffset":[0,0.5,0],
     "screenshotResolution":[512,512],
     "screenshotFOV":75,
+    "screenshotBackground":[1,1,1],  // rgb
+    "screenshotBackground":"url"     // or url of image
     "mToonAtlasSize":2048,
     "mToonAtlasSizeTransp":2048,
     "stdAtlasSize":2048,
