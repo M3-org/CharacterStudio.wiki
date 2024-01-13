@@ -210,7 +210,8 @@ Example:
 ```json
 "downloadOptions":{
     "scale":0.7,
-    "screenshotFaceDistance":[0,0,0.3],
+    "screenshotFaceDistance":1,
+    "screenshotFaceOffset":[0,0.5,0],
     "screenshotResolution":[512,512],
     "screenshotFOV":75,
     "mToonAtlasSize":2048,
